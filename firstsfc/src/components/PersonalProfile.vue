@@ -1,22 +1,5 @@
 <template>
-    <!doctype html>
-<html lang="en">
-  <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <link rel="stylesheet" href="css/style.css?version=1.0" />
-    <link rel="stylesheet" href="css/rwd.css?version=1.0" />
-
-    <link rel="preconnect" href="https://fonts.googleapis.com" />
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-
-    <link
-      href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap"
-      rel="stylesheet"
-    />
-    <title>Personal Profile Page</title>
-  </head>
-  <body>
+   <div class="personal-profile">
     <!-- Appbar Section -->
     <div class="grid-header">
       <div class="header-main">
@@ -50,7 +33,7 @@
 
     <!-- Introduction Section -->
 
-    <div id="app">
+    
       <div class="grid-introduction" id="introduction">
         <div class="box box-1">
           <div class="box-header-introduction">
@@ -672,13 +655,61 @@
 
         <button @click="closeImage">Close</button>
       </div>
-    </div>
-
-    <!--  Vue -->
-    <script src="https://unpkg.com/vue@3/dist/vue.global.js"></script>
-    <script src="js/vue.js"></script>
-    <script src="js/script.js"></script>
-  </body>
-</html>
-
+    
+</div>
 </template>
+
+<script>
+export default {
+    data() {
+        return {
+            selectedImage: null,
+            lastScrollY: 0
+        }
+    },
+
+    methods: {
+        openImage(image) {
+            this.selectedImage = image;
+        },
+
+        closeImage() {
+            this.selectedImage = null;
+        },
+
+        handleScroll() {
+            const header = document.querySelector(".grid-header");
+
+            if (!header) return;
+
+            const currentScrollY = window.scrollY;
+
+            if (currentScrollY > this.lastScrollY && currentScrollY > 100) {
+                header.classList.add("hide");
+            } else {
+                header.classList.remove("hide");
+            }
+
+            this.lastScrollY = currentScrollY;
+        },
+
+        hideHeader() {
+            const header = document.querySelector(".grid-header");
+
+            if (header) {
+                header.classList.add("hide");
+            }
+        }
+    },
+
+    mounted() {
+        this.lastScrollY = window.scrollY;
+
+        window.addEventListener("scroll", this.handleScroll);
+    },
+
+    beforeUnmount() {
+        window.removeEventListener("scroll", this.handleScroll);
+    }
+}
+</script>

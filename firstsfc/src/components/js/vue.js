@@ -1,6 +1,5 @@
-const { createApp } = Vue;
-
-createApp({
+<script>
+export default {
     data() {
         return {
             selectedImage: null
@@ -16,5 +15,5 @@ createApp({
             this.selectedImage = null;
         }
     }
-
-}).mount("#app");
+}
+</script>
