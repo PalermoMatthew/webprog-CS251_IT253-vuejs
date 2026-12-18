@@ -1,5 +1,5 @@
 <template>
-  <div class="cookies">
+ <div class="cookies">
     <h2>{{ name }}</h2>
     <p>{{ message }}</p>
   </div>
