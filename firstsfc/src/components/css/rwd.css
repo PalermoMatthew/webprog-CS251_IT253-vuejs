@@ -1,0 +1,214 @@
+
+/* ============================= */
+/* TABLET (768px - 1023px) */
+/* ============================= */
+
+@media screen and (max-width: 1023px) {
+
+    /* Appbar */
+    .grid-header {
+        gap: 20px;
+        justify-content: space-around;
+        align-items: center;
+    }
+
+    .header-main {
+        padding: 10px;
+    }
+
+    .header-main h1 {
+        font-size: 20px;
+    }
+
+    .header-item {
+        padding: 5px;
+    }
+
+    .header-item h1 {
+        font-size: 16px;
+    }
+
+    /* Grid layouts */
+    .grid-introduction,
+    .grid-skills,
+    .grid-likes {
+        margin-left: 40px;
+        margin-right: 40px;
+        gap: 25px;
+    }
+
+    .grid-gallery {
+        margin-left: 40px;
+        margin-right: 40px;
+    }
+
+    /* Content */
+    p, li {
+        font-size: 17px;
+    }
+
+    /* Gallery images */
+    .gallery-img {
+        width: 100%;
+        height: 300px;
+    }
+
+    .box-content-gallery {
+        grid-template-columns: repeat(2, 1fr);
+        padding: 20px;
+    }
+}
+
+
+/* ============================= */
+/* MOBILE (767px and below) */
+/* ============================= */
+
+@media screen and (max-width: 767px) {
+
+    /* Appbar */
+    .grid-header {
+        gap: 0;
+        justify-content: space-around;
+        align-items: center;
+        padding: 5px 0;
+    }
+
+    .header-main {
+        display: none;
+    }
+
+    .header-item {
+        padding: 5px;
+    }
+
+    .header-item h1 {
+        font-size: 11px;
+        margin: 5px 0;
+    }
+
+    /* Section dividers */
+    .divider {
+        gap: 15px;
+        padding: 5px;
+    }
+
+    .appbar-item {
+        font-size: 20px;
+    }
+
+    /* Main grids */
+    .grid-introduction,
+    .grid-skills,
+    .grid-likes,
+    .grid-gallery {
+        grid-template-columns: 1fr;
+        margin: 30px 15px;
+        gap: 20px;
+    }
+
+    /* Remove spanning on mobile */
+    .box-1 {
+        grid-column: span 1;
+    }
+
+    /* Content */
+    .box-content {
+        padding: 15px;
+    }
+
+    .box-content-bordered {
+        padding: 15px;
+    }
+
+    p, li {
+        font-size: 15px;
+    }
+
+    h2 {
+        font-size: 20px;
+    }
+
+    h3 {
+        font-size: 20px;
+    }
+
+    /* Image containers */
+    .box-content-img {
+        gap: 15px;
+        padding: 15px;
+    }
+
+    .likes-img {
+        width: 130px;
+        height: 130px;
+    }
+
+    /* Gallery */
+    .box-content-gallery {
+        grid-template-columns: 1fr;
+        padding: 15px;
+        gap: 20px;
+    }
+
+    .gallery-img {
+        width: 100%;
+        height: auto;
+        max-height: 300px;
+    }
+
+    /* Profile image */
+    .profile-img {
+        width: 150px;
+        height: 150px;
+    }
+
+    /* Image preview */
+    .preview-img {
+        max-width: 95%;
+        max-height: 80%;
+    }
+
+    button {
+        font-size: 14px;
+        padding: 8px 15px;
+    }
+}
+
+
+/* ============================= */
+/* SMALL MOBILE (400px and below) */
+/* ============================= */
+
+@media screen and (max-width: 400px) {
+
+    .header-item h1 {
+        font-size: 9px;
+    }
+
+    .divider {
+        gap: 8px;
+    }
+
+    .appbar-item {
+        font-size: 16px;
+    }
+
+    .grid-introduction,
+    .grid-skills,
+    .grid-likes,
+    .grid-gallery {
+        margin-left: 10px;
+        margin-right: 10px;
+    }
+
+    .likes-img {
+        width: 110px;
+        height: 110px;
+    }
+
+    p, li {
+        font-size: 14px;
+    }
+
+}
