@@ -161,4 +161,21 @@ const profile = {
 .topic h2 {
   margin-bottom: 0.5rem;
 }
+
+.topic {
+    background-color: rgb(84, 84, 236);
+}
+
+.description {
+    background-color: antiquewhite;
+}
+
+h2 {
+    font-size: 20px;
+    font-weight: bold;
+}
+
+p {
+    font-size: 15px;
+}
 </style>
